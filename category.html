@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catégorie — 11 Parfumerie Styler</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js?v=20260521_3"></script>
+  <script defer src="scripts.js?v=20260521_3"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a href="shop.html" class="brand-mark">
+        <img src="LOGO.png" alt="11 Parfumerie Styler" class="brand-logo">
+        <div class="brand-copy">
+          <span class="brand-kicker"><span class="back-icon">←</span>Retour boutique</span>
+          <span id="categoryTitle" class="brand-name font-playfair">Categorie</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="header-link">Accueil</a>
+        <a href="cart.html" class="header-pill">Panier</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container site-main">
+    <section id="categoryBanner" class="page-hero compact">
+      <div class="page-copy">
+        <span id="categoryBannerTitle" class="eyebrow">Collection</span>
+        <h1 class="font-playfair page-title">Selection par categorie</h1>
+      </div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Resultats</span>
+          <h2 class="font-playfair section-title">Produits disponibles</h2>
+        </div>
+      </div>
+      <div id="categoryGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navigation rapide">
+    <a href="index.html">Accueil</a>
+    <a href="shop.html" class="active">Boutique</a>
+    <a href="cart.html">Panier</a>
+    <a href="checkout.html">Commander</a>
+  </nav>
+
+  <a href="cart.html" class="cart-float" data-count="0">Panier</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <span class="eyebrow light">11 Parfumerie Styler</span>
+        <div class="footer-title font-playfair">Luxury Fragrance Collection</div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 11 Parfumerie Styler. Tous droits reserves.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

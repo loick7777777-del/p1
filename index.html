@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>11 Parfumerie Styler — Luxury Fragrance Collection</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js?v=20260521_3"></script>
+  <script defer src="scripts.js?v=20260521_3"></script>
+</head>
+<body class="index-page">
+  <header class="site-header" role="banner" aria-label="En-tête du site">
+    <div class="container site-header-inner">
+      <a href="index.html" class="brand-mark">
+        <img src="LOGO.png" alt="11 Parfumerie Styler" class="brand-logo">
+        <div class="brand-copy">
+          <span class="brand-kicker">11 Parfumerie</span>
+          <span class="brand-name font-playfair">Luxury Fragrance Collection</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="cart.html" class="header-pill" aria-label="Voir le panier">Panier <span id="cartCount" aria-live="polite">0</span></a>
+        <button id="menuBtn" class="header-menu" aria-label="Ouvrir le menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container site-main">
+    <section class="home-hero">
+      <div class="home-hero-copy">
+        <span class="eyebrow">Collection signature</span>
+        <h1 class="font-playfair hero-title">Des parfums elegants pour chaque style et chaque moment</h1>
+        <p class="hero-text-main">Decouvre une selection raffinee de fragrances homme, femme et mixte, presentees dans une boutique moderne, rapide et simple a commander.</p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn-primary">Explorer la boutique</a>
+          <a href="checkout.html" class="btn-secondary">Commander via WhatsApp</a>
+        </div>
+      </div>
+      <div class="home-hero-visual">
+        <div class="hero-tagline">L'élégance en chaque goutte</div>
+        <div class="hero-stats" id="heroStats">
+          <div class="hero-stat-card">
+            <div class="hero-stat-head">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="hero-stat-label">Visiteurs en ligne</span>
+            </div>
+            <span class="hero-stat-value" id="visitorCount">98</span>
+          </div>
+          <div class="hero-stat-card hero-stat-card--accent">
+            <span class="hero-stat-value" id="purchaseCount">46</span>
+            <span class="hero-stat-label">Achats confirmés</span>
+          </div>
+        </div>
+        <div class="hero-visual-panel">
+          <div class="perfume-animation"></div>
+          <div class="carousel-wrapper">
+            <div class="carousel-hero" id="carouselHero">
+              <img src="Parfum_Pute_XS_Me_Love_Hanna's_Secret_Categorie_Oriental_Boisé_Genre_Mixte_50ml_1.7_Fl.Oz--4000FR.jfif" alt="Pute XS Me Love" class="carousel-img">
+              <img src="Parfum_Rifaaqat_Paris_Corner_Édition_Classique_Catégorie_Oriental_Genre_Mixte--15000FR.jfif" alt="Rifaaqat Paris" class="carousel-img">
+              <img src="Parfum_Zara_Night_Pour_Homme_II_Catégorie_Oriental_Fougère_Genre_Homme--25.000FR.jfif" alt="Zara Night" class="carousel-img">
+            </div>
+            <div class="carousel-indicators">
+              <span class="indicator active" data-slide="0"></span>
+              <span class="indicator" data-slide="1"></span>
+              <span class="indicator" data-slide="2"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-panel section-card">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Recherche rapide</span>
+          <h2 class="font-playfair section-title">Trouve ton parfum en quelques secondes</h2>
+        </div>
+        <a href="shop.html" class="section-link">Voir tout le catalogue</a>
+      </div>
+      <input id="searchInput" placeholder="Rechercher un parfum, une note ou une categorie..." class="shop-search search-large">
+      <div class="filter-chips chips-scroll" id="categoriesContainer"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Nouveautés</span>
+          <h2 class="font-playfair section-title">Derniers parfums ajoutés</h2>
+        </div>
+        <a href="shop.html?view=news" class="section-link">Voir toutes les nouveautés</a>
+      </div>
+      <div id="homeNewArrivals" class="product-grid"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Selection</span>
+          <h2 class="font-playfair section-title">Parfums populaires</h2>
+        </div>
+        <a href="shop.html" class="section-link">Visiter la boutique</a>
+      </div>
+      <div id="productsGrid" class="product-grid"></div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Univers</span>
+          <h2 class="font-playfair section-title">Parcourir par categorie</h2>
+        </div>
+      </div>
+      <div class="filter-chips" id="footerCategories"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navigation rapide">
+    <a href="index.html" class="active">Accueil</a>
+    <a href="shop.html">Boutique</a>
+    <a href="cart.html">Panier</a>
+    <a href="checkout.html">Commander</a>
+  </nav>
+
+  <a href="cart.html" class="cart-float" data-count="0">Panier</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <span class="eyebrow light">11 Parfumerie Styler</span>
+        <div class="footer-title font-playfair">Luxury Fragrance Collection</div>
+        <div class="footer-contact">
+          <a href="tel:+2250123456789">WhatsApp / Téléphone : +225 01  51 28 88 05</a>
+          <span><a href="mailto:contact@11parfumeriestyler.com">contact@11parfumeriestyler.com</a></span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 11 Parfumerie Styler. Tous droits reserves.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

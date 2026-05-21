@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panier — 11 Parfumerie Styler</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js?v=20260521_2"></script>
+  <script defer src="scripts.js?v=20260521_2"></script>
+</head>
+<body>
+  <header class="container topbar">
+    <a href="shop.html" class="font-playfair back-link"><span class="back-icon">←</span>Boutique</a>
+    <div>Panier</div>
+  </header>
+
+  <main class="container">
+    <div id="cartList" class="space-y-4"></div>
+
+    <div class="mt-4 bg-white p-4 rounded-xl shadow-sm">
+      <div class="flex justify-between font-semibold"><div>Total</div><div id="cartTotal" class="text-lg">0 FR</div></div>
+      <div class="mt-4 flex gap-2">
+        <a href="shop.html" class="flex-1 text-center p-3 rounded-xl bg-gray-100 text-black font-semibold hover:bg-gray-200 transition">Continuer</a>
+        <a id="toCheckout" href="checkout.html" class="flex-1 text-center p-3 rounded-xl bg-red-600 text-white font-semibold hover:bg-red-700 transition shadow-md">Commander</a>
+      </div>
+    </div>
+  </main>
+
+  <a href="cart.html" class="fixed right-4 bottom-20 bg-red-600 px-4 py-3 rounded-full shadow-xl text-white uppercase tracking-[0.16em] text-xs cart-float" data-count="0">Panier</a>
+
+  <footer>
+    <div class="container">
+      <div style="margin-bottom:1.5rem">
+        <div class="text-lg font-algerian uppercase tracking-[0.15em] text-white mb-1">11 Parfumerie Styler</div>
+      </div>
+      <div style="padding:1rem 0;border-top:1px solid rgba(255,255,255,0.1);font-size:12px;color:#666">
+        <p>© 2026 11 Parfumerie Styler. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

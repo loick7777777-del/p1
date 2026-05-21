@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boutique — 11 Parfumerie Styler</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js?v=20260521_3"></script>
+  <script defer src="scripts.js?v=20260521_3"></script>
+</head>
+<body>
+  <header class="site-header" role="banner" aria-label="Navigation boutique">
+    <div class="container site-header-inner">
+      <a href="index.html" class="brand-mark">
+        <img src="LOGO.png" alt="11 Parfumerie Styler" class="brand-logo">
+        <div class="brand-copy">
+          <span class="brand-kicker">11 Parfumerie Styler</span>
+          <span class="brand-name font-playfair">Boutique</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="header-link">Accueil</a>
+        <a href="checkout.html" class="header-link">Commander</a>
+        <a href="cart.html" class="header-pill" aria-label="Voir le panier">Panier <span id="cartCount2" aria-live="polite">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container site-main">
+    <section class="page-hero">
+      <div class="page-copy">
+        <span class="eyebrow">Catalogue complet</span>
+        <h1 class="font-playfair page-title">Decouvre nos parfums disponibles</h1>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Recherche et tri</span>
+          <h2 class="font-playfair section-title">Trouve rapidement le bon parfum</h2>
+        </div>
+      </div>
+      <div class="shop-toolbar">
+        <label class="shop-search-group">
+          <span class="sr-only">Rechercher un parfum</span>
+          <input id="shopSearch" placeholder="Rechercher un parfum, une note ou une marque..." class="shop-search" />
+        </label>
+        <div class="filter-group">
+          <label for="sortSelect">Trier</label>
+          <select id="sortSelect" class="filter-select">
+            <option value="default">Recommande</option>
+            <option value="price-asc">Prix: bas vers haut</option>
+            <option value="price-desc">Prix: haut vers bas</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label>Filtrer par categorie</label>
+        <div class="filter-chips" id="shopCategories"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Mis en avant</span>
+          <h2 class="font-playfair section-title">Nouveautes</h2>
+        </div>
+      </div>
+      <div id="newArrivals" class="product-grid"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Catalogue</span>
+          <h2 class="font-playfair section-title">Tous les produits</h2>
+        </div>
+      </div>
+      <div id="shopGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navigation rapide">
+    <a href="index.html">Accueil</a>
+    <a href="shop.html" class="active">Boutique</a>
+    <a href="cart.html">Panier</a>
+    <a href="checkout.html">Commander</a>
+  </nav>
+
+  <a href="cart.html" class="cart-float" data-count="0">Panier</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <span class="eyebrow light">11 Parfumerie Styler</span>
+        <div class="footer-title font-playfair">Luxury Fragrance Collection</div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 11 Parfumerie Styler. Tous droits reserves.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

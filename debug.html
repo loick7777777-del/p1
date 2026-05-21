@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Debug</title>
+</head>
+<body>
+  <main style="font-family:system-ui, sans-serif; padding:16px">
+    <h1>Debug scripts.js</h1>
+    <pre id="out" style="white-space:pre-wrap;background:#f5f5f5;padding:12px;border-radius:8px"></pre>
+  </main>
+  <script>
+    (async () => {
+      const out = document.getElementById('out');
+      try {
+        const res = await fetch('scripts.js?v=20260521');
+        const code = await res.text();
+        const url = URL.createObjectURL(new Blob([code], { type: 'text/javascript' }));
+        try {
+          await import(url);
+          out.textContent = 'OK: scripts.js importé sans erreur.';
+        } finally {
+          URL.revokeObjectURL(url);
+        }
+      } catch (e) {
+        out.textContent = String(e && (e.stack || e.message || e));
+        console.error(e);
+      }
+    })();
+  </script>
+</body>
+</html>
